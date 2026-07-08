@@ -21,11 +21,11 @@ $users = [
 ];
 ```
 
-[English]
-# Divide the users into teams of two with the smallest possible age difference.
-# If there is an odd number of users, form one team of three.
+# [English]
+Divide the users into teams of two with the smallest possible age difference.
+If there is an odd number of users, form one team of three.
 
-[Russian]
-# Разделить пользователей на команды по 2 человека, с минимальной разницей в возрастах.
-# Если кому-то нет пары - создать команду из 3 человек.
+# [Russian]
+Разделить пользователей на команды по 2 человека, с минимальной разницей в возрастах.
+Если кому-то нет пары - создать команду из 3 человек.
 
